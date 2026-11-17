@@ -1,15 +1,9 @@
 
-:root {
-  font-family: 'DM Sans', sans-serif;
-  color: #202920;
-  background: #f8f9f4;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 * {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
@@ -20,34 +14,40 @@ html {
 }
 
 body {
-  margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  overflow-x: hidden;
+  font-family: 'DM Sans', sans-serif;
+  background: #f5f3e9;
+  color: #202923;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 button,
 input,
-textarea {
+textarea,
+select {
   font: inherit;
 }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
+button {
+  cursor: pointer;
 }
 
-img,
-svg {
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
   display: block;
   max-width: 100%;
 }
 
-::selection {
-  background: #c8f169;
-  color: #202920;
-}
-
-:focus-visible {
-  outline: 2px solid #267a4c;
-  outline-offset: 4px;
+#root {
+  min-height: 100vh;
+  width: 100%;
 }

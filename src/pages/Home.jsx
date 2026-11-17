@@ -8,7 +8,7 @@ function Home() {
         <div className="home-profile">
           <div className="home-photo-frame">
             <img
-              src="/my profile.jpeg"
+              src="/profile.png"
               alt="Muhammed Sahal"
               className="home-profile-photo"
             />
