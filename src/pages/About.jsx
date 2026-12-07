@@ -1,3 +1,4 @@
+
 import { useEffect, useRef } from 'react'
 import { Canvas, useFrame } from '@react-three/fiber'
 import { Float, Sparkles } from '@react-three/drei'
@@ -137,7 +138,7 @@ function About() {
         ease: 'power3.out',
       })
 
-      gsap.from('.about-portrait', {
+      gsap.from('.about-tech-animation', {
         y: 55,
         opacity: 0,
         scale: 0.96,
@@ -216,17 +217,11 @@ function About() {
           </div>
 
           <div className="about-hero-visual">
-            <div className="about-3d-scene">
-              <AboutScene />
-            </div>
-
-            <div className="about-portrait">
-              <img
-                src="/sahal.png"
-                alt="Muhammed Sahal"
-                className="about-profile-image"
-              />
-            </div>
+            <img
+              src="/about-tech-animation.gif"
+              alt="Developer working with modern web technologies"
+              className="about-tech-animation"
+            />
 
             <div className="about-orbit-label about-orbit-top">
               <span></span>
